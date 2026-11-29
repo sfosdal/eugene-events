@@ -2069,6 +2069,43 @@
    "time": "10:00",
    "url": "https://www.eugenesaturdaymarket.org/",
    "type": "community"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "Market for the Strange",
+   "date": "2026-11-28",
+   "time": "11:00",
+   "url": "https://www.marketforthestrange.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Autzen Stadium",
+   "title": "Oregon Ducks Football vs. University of Washington Huskies Football",
+   "date": "2026-11-28",
+   "time": "16:30:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-football-vs-university-of-eugene-oregon-11-28-2026/event/0F00648FEA10F7D0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBC"
+    ]
+   }
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Fermata – The Giving Gala",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://www.fermataballetcollective.com/events",
+   "type": "arts"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Ballet Fantastique: Christmas Carol",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "url": "https://hultcenter.org/events/bfan-christmas-carol-2627/",
+   "type": "arts"
   }
  ]
 }
