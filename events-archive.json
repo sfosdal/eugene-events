@@ -2106,6 +2106,22 @@
    "time": "19:30",
    "url": "https://hultcenter.org/events/bfan-christmas-carol-2627/",
    "type": "arts"
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Friends, Fam, & Fermata",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "url": "https://www.fermataballetcollective.com/events",
+   "type": "arts"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Ballet Fantastique: Christmas Carol",
+   "date": "2026-11-29",
+   "time": "14:30",
+   "url": "https://hultcenter.org/events/bfan-christmas-carol-2627/",
+   "type": "arts"
   }
  ]
 }
