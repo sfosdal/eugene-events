@@ -2138,6 +2138,49 @@
    "time": "19:30",
    "url": "https://hultcenter.org/events/mark-oconnors-appalachian-christmas/",
    "type": "arts"
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "Jammin' With The Pros Jazz Jam",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-2-jammin-with-the-pros-jazz-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Women's Basketball vs. Southern University Womens Basketball",
+   "date": "2026-12-02",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/oregon-womens-basketball-vs-southern-university-eugene-oregon-12-02-2026/event/0F0065419E717C03",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T00:39:19.604Z",
+    "from": 8
+   }
+  },
+  {
+   "venue": "Beall Concert Hall",
+   "title": "Campus Orchestra & Repertoire Singers",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://ticket.uoregon.edu/somd27/10590",
+   "type": "arts"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Cat Clyde & Dean Johnson",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://hultcenter.org/events/cat-clyde-dean-johnson/",
+   "type": "arts"
   }
  ]
 }
