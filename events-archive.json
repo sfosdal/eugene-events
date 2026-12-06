@@ -2253,6 +2253,77 @@
    "time": "19:30",
    "url": "https://wildishtheater.com/event/elite-dance-movie-night",
    "type": "arts"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "Oregon Knife Collectors Mini Show",
+   "date": "2026-12-05",
+   "time": "09:00",
+   "url": "https://www.oregonknifecollectors.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "The Eugene Saturday Market Holiday Market",
+   "date": "2026-12-05",
+   "time": "10:00",
+   "url": "https://www.eugenesaturdaymarket.org/",
+   "type": "community"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Ducks Men's Basketball vs. USC Trojans Men's Basketball",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-mens-basketball-vs-usc-eugene-oregon-12-05-2026/event/0F00653E803C4090",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-02T01:16:35.156Z",
+    "from": 14
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "The Amazing Bubble Man",
+   "date": "2026-12-05",
+   "time": "14:00",
+   "url": "https://app.arts-people.com/?show=333166",
+   "type": "arts"
+  },
+  {
+   "venue": "Gill Coliseum",
+   "title": "Oregon State Beavers Mens Basketball vs. Southern Miss Golden Eagles Mens Basketball",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://osubeavers.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CW"
+    ]
+   }
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Buck Meek",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/buck-meek-wow-hall-tickets/14176954",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T01:45:15.630Z",
+    "from": 31.55
+   }
   }
  ]
 }
