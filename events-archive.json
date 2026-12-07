@@ -2324,6 +2324,57 @@
     "checked": "2026-12-05T01:45:15.630Z",
     "from": 31.55
    }
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "Picc-A-Dilly Flea Market",
+   "date": "2026-12-06",
+   "time": "10:00",
+   "url": "https://www.piccadillyflea.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Concert Choir: Gloria! A Holiday Celebration",
+   "date": "2026-12-06",
+   "time": "14:30",
+   "url": "https://hultcenter.org/events/ecc-gloria-a-holiday-celebration/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Chamber Music Amici- The Nordic Sound",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://wildishtheater.com/event/chamber-music-amici-the-nordic-sound/",
+   "type": "concert"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Women's Basketball vs. UCLA Bruins Women's Basketball",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/oregon-womens-basketball-vs-ucla-bruins-eugene-oregon-12-06-2026/event/0F0065419E7E7C1E",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-02T20:41:29.252Z",
+    "from": 13
+   }
+  },
+  {
+   "venue": "Beall Concert Hall",
+   "title": "Gospel Ensembles",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "url": "https://ticket.uoregon.edu/somd27/10592",
+   "type": "arts"
   }
  ]
 }
