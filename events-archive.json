@@ -2375,6 +2375,42 @@
    "time": "17:00",
    "url": "https://ticket.uoregon.edu/somd27/10592",
    "type": "arts"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Ducks Men's Basketball vs. Western Oregon Wolves Mens Basketball",
+   "date": "2026-12-09",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-mens-basketball-vs-western-eugene-oregon-12-09-2026/event/0F00653E8037408B",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-08T22:26:23.790Z",
+    "from": 11
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Indigenous Film Night: Journey Home, David Gulpilil",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://hultcenter.org/events/indigenous-film-night-journey-home/",
+   "type": "arts"
+  },
+  {
+   "venue": "Beall Concert Hall",
+   "title": "Kevin Liang DMA Piano Recital",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "url": "https://calendar.uoregon.edu/event/kevin-liang-dma-piano-recital",
+   "type": "arts"
   }
  ]
 }
