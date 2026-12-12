@@ -2441,6 +2441,41 @@
     "checked": "2026-12-10T00:08:51.649Z",
     "from": 31.55
    }
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "The Royal We – Wayne Horvitz, Skerik, Andy Coe, D'vonne Lewis and Geoff Harper",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-11-the-royal-we-wayne-horvitz-skerik-andy-coe-dvonne-lewis-and-geoff-harper/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gill Coliseum",
+   "title": "Oregon State Beavers Mens Basketball vs. Lamar University Cardinals Mens Basketball",
+   "date": "2026-12-11",
+   "time": "18:30:00",
+   "url": "https://osubeavers.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Beyond Toxics Fundraiser Concert with Aaron Meyer",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/beyond-toxics-fundraiser-concert-with-wow-hall-tickets/15031243",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T00:09:19.864Z",
+    "from": 31.55
+   }
   }
  ]
 }
