@@ -2476,6 +2476,58 @@
     "checked": "2026-12-10T00:09:19.864Z",
     "from": 31.55
    }
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "The Eugene Saturday Market Holiday Market",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.eugenesaturdaymarket.org/",
+   "type": "community"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "26th Annual Authors and Artists Fair",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://sites.google.com/site/lanelibraryleague/home",
+   "type": "community"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Ducks Men's Basketball vs. Indiana State University Sycamores Mens Basketball",
+   "date": "2026-12-12",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-mens-basketball-vs-indiana-eugene-oregon-12-12-2026/event/0F00653E8041409D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:59:39.943Z",
+    "from": 10
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "CANCELLED – House of DeVille: Holiday Spectacular",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://www.thehouseofdeville.com/events/a-holiday-spectacular-burlesque-cirque-show",
+   "type": "arts"
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "/2026 – An Evening with the Garcia Birthday Band",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "url": "https://whirledpies.com/event/12-12-garcia-birthday-band/",
+   "type": "concert"
   }
  ]
 }
