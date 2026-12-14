@@ -2528,6 +2528,44 @@
    "time": "20:00",
    "url": "https://whirledpies.com/event/12-12-garcia-birthday-band/",
    "type": "concert"
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Dance to be Free Student Winter Showcase",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "url": "https://app.arts-people.com/index.php?show=374996",
+   "type": "arts"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Symphony: Handel - Messiah",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://hultcenter.org/events/2627-messiah-masterwork-4/",
+   "type": "arts"
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Xcape Adult Dance Classes Showcase",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://app.arts-people.com/?show=374996",
+   "type": "arts"
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Opal In Sky & Foxcult",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/opal-in-sky-foxcult-wow-hall-tickets/14343154",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:16:13.183Z",
+    "from": 28.46
+   }
   }
  ]
 }
