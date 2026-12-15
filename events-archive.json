@@ -2566,6 +2566,35 @@
     "checked": "2026-12-12T17:16:13.183Z",
     "from": 28.46
    }
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "HISTORY PUB-\"Stuck in the Middle with You: The “True” Story of Adam and Eve in Eden\" by Deborah Green",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-14-history-pub-stuck-in-the-middle-with-you-the-true-story-of-adam-and-eve-in-eden-by-deborah-green/",
+   "type": "concert"
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "Woven Fiber Amulet Craft Class",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-14-woven-fiber-amulet-craft-class/",
+   "type": "concert"
+  },
+  {
+   "venue": "Gill Coliseum",
+   "title": "Oregon State Beavers Mens Basketball vs. Arizona State Sun Devils Mens Basketball",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://osubeavers.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "CBSSN"
+    ]
+   }
   }
  ]
 }
