@@ -2595,6 +2595,67 @@
      "CBSSN"
     ]
    }
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "Jammin' With The Pros Jazz Jam",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://whirledpies.com/event/12-16-jammin-with-the-pros-jazz-jam/",
+   "type": "concert"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Women's Basketball vs. University of Portland Women's Basketball",
+   "date": "2026-12-16",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/oregon-womens-basketball-vs-university-of-eugene-oregon-12-16-2026/event/0F0065419E897C3D",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:20:11.349Z",
+    "from": 8
+   }
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "MOVE: Where Faith Finds Its Rhythm",
+   "date": "2026-12-16",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/move-where-faith-finds-its-wow-hall-tickets/15062983",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:52.881Z",
+    "from": 11.76
+   }
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Ducks Men's Basketball vs. Southern University Basketball",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-mens-basketball-vs-southern-eugene-oregon-12-16-2026/event/0F00653E804640A4",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "BTN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-15T07:20:31.564Z",
+    "from": 12
+   },
+   "soldOut": true
   }
  ]
 }
