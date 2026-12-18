@@ -2656,6 +2656,41 @@
     "from": 12
    },
    "soldOut": true
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "A3 Comedy of Errors",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "url": "https://wildishtheater.com/event/a3-comedy-of-errors/",
+   "type": "arts"
+  },
+  {
+   "venue": "Gill Coliseum",
+   "title": "Oregon State Beavers Mens Basketball vs. Cleveland State Vikings Mens Basketball",
+   "date": "2026-12-17",
+   "time": "18:30:00",
+   "url": "https://osubeavers.com/sports/mens-basketball/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "YouTube"
+    ]
+   }
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Ben Rice’s 2nd Annual Christmas Blues Guitar Show",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/ben-rices-2nd-annual-christmas-wow-hall-tickets/15064773",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:42:35.000Z",
+    "from": 31.03
+   }
   }
  ]
 }
