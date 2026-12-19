@@ -2691,6 +2691,36 @@
     "checked": "2026-12-15T06:42:35.000Z",
     "from": 31.03
    }
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Revelers Aerial Works: As You Wish - A Circus Fairytale",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://hultcenter.org/events/revelers-as-you-wish/",
+   "type": "arts"
+  },
+  {
+   "venue": "WOW Hall",
+   "title": "Yob",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/yob-wow-hall-tickets/14360854",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:36:45.439Z",
+    "from": 31.55
+   }
+  },
+  {
+   "venue": "Whirled Pies",
+   "title": "Kinky Bingo",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://whirledpies.com/event/12-18-kinky-bingo/",
+   "type": "community"
   }
  ]
 }
