@@ -2721,6 +2721,73 @@
    "time": "21:00",
    "url": "https://whirledpies.com/event/12-18-kinky-bingo/",
    "type": "community"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "Collectors West Gun Show",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "url": "https://collectorswest.com/oregon/",
+   "type": "community"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "The Eugene Saturday Market Holiday Market",
+   "date": "2026-12-19",
+   "time": "10:00",
+   "url": "https://www.eugenesaturdaymarket.org/",
+   "type": "community"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Ballet: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "url": "https://hultcenter.org/events/ebc-the-nutcracker-26/",
+   "type": "arts"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Women's Basketball vs. Montana State Women's Basketball",
+   "date": "2026-12-19",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/oregon-womens-basketball-vs-montana-state-eugene-oregon-12-19-2026/event/0F0065419E947C58",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "B1G+"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:35:09.274Z",
+    "from": 8
+   }
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "Calvin Smith – Home for the Holidays",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://app.arts-people.com/index.php?show=333172",
+   "type": "concert"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Revelers Aerial Works: As You Wish - A Circus Fairytale",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://hultcenter.org/events/revelers-as-you-wish/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Ballet: The Nutcracker",
+   "date": "2026-12-19",
+   "time": "19:30",
+   "url": "https://hultcenter.org/events/ebc-the-nutcracker-26/",
+   "type": "arts"
   }
  ]
 }
