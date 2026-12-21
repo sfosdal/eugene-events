@@ -2788,6 +2788,50 @@
    "time": "19:30",
    "url": "https://hultcenter.org/events/ebc-the-nutcracker-26/",
    "type": "arts"
+  },
+  {
+   "venue": "Lane Events Center",
+   "title": "Picc-A-Dilly Flea Market",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "url": "https://www.piccadillyflea.com/",
+   "type": "community"
+  },
+  {
+   "venue": "Matthew Knight Arena",
+   "title": "Oregon Ducks Men's Basketball vs. Portland State Men's Basketball",
+   "date": "2026-12-20",
+   "time": "13:30:00",
+   "url": "https://www.ticketmaster.com/oregon-ducks-mens-basketball-vs-portland-eugene-oregon-12-20-2026/event/0F00653E804B40B3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NBCSN"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-19T01:01:31.337Z",
+    "from": 10
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Wildish Theater",
+   "title": "4th Annual Side Hustle Christmas Show!",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "url": "https://app.arts-people.com/index.php?show=333165",
+   "type": "concert"
+  },
+  {
+   "venue": "Hult Center",
+   "title": "Eugene Ballet: The Nutcracker",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "url": "https://hultcenter.org/events/ebc-the-nutcracker-26/",
+   "type": "arts"
   }
  ]
 }
